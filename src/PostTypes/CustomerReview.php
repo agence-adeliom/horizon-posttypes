@@ -5,7 +5,10 @@ declare(strict_types=1);
 namespace Adeliom\HorizonPostTypes\PostTypes;
 
 use Adeliom\HorizonTools\Enum\FilterTypesEnum;
+use Adeliom\HorizonTools\Labels\Gender;
+use Adeliom\HorizonTools\Labels\Noun;
 use Adeliom\HorizonTools\PostTypes\AbstractPostType;
+use Adeliom\HorizonTools\Services\ObjectLabelService;
 use Extended\ACF\Fields\Group;
 use Extended\ACF\Fields\Image;
 use Extended\ACF\Fields\Number;
@@ -32,23 +35,13 @@ class CustomerReview extends AbstractPostType
     public function getConfig(array $config = []): array
     {
         $config['args'] = [
-            'label' => __('Avis', 'horizon-posttypes'),
-            'labels' => [
-                'name' => __('Avis', 'horizon-posttypes'),
-                'singular_name' => __('Avis', 'horizon-posttypes'),
-                'menu_name' => __('Avis', 'horizon-posttypes'),
-                'add_new' => __('Ajouter un avis', 'horizon-posttypes'),
-                'add_new_item' => __('Ajouter un nouvel avis', 'horizon-posttypes'),
-                'edit_item' => __('Modifier l’avis', 'horizon-posttypes'),
-                'new_item' => __('Nouvel avis', 'horizon-posttypes'),
-                'view_item' => __('Voir l’avis', 'horizon-posttypes'),
-                'view_items' => __('Voir les avis', 'horizon-posttypes'),
-                'search_items' => __('Rechercher un avis', 'horizon-posttypes'),
-                'not_found' => __('Aucun avis trouvé', 'horizon-posttypes'),
-                'not_found_in_trash' => __('Aucun avis trouvé dans la corbeille', 'horizon-posttypes'),
-                'all_items' => __('Tous les avis', 'horizon-posttypes'),
-                'archives' => __('Archives des avis', 'horizon-posttypes'),
-            ],
+            'labels' => ObjectLabelService::postType(
+                Noun::fr('Avis', 'Avis', Gender::Masculine),
+                Noun::en('Review', 'Reviews'),
+                Noun::de('Bewertung', 'Bewertungen', Gender::Feminine),
+                Noun::es('Opinión', 'Opiniones', Gender::Feminine),
+                Noun::it('Recensione', 'Recensioni', Gender::Feminine),
+            ),
             'menu_icon' => 'dashicons-star-filled',
             'supports' => ['title'],
             'publicly_queryable' => false,

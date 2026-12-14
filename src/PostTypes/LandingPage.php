@@ -5,7 +5,10 @@ declare(strict_types=1);
 namespace Adeliom\HorizonPostTypes\PostTypes;
 
 use Adeliom\HorizonTools\Fields\Buttons\ButtonField;
+use Adeliom\HorizonTools\Labels\Gender;
+use Adeliom\HorizonTools\Labels\Noun;
 use Adeliom\HorizonTools\PostTypes\AbstractPostType;
+use Adeliom\HorizonTools\Services\ObjectLabelService;
 
 class LandingPage extends AbstractPostType
 {
@@ -19,23 +22,13 @@ class LandingPage extends AbstractPostType
     public function getConfig(array $config = []): array
     {
         $config['args'] = [
-            'label' => __('LandingPage', 'horizon-posttypes'),
-            'labels' => [
-                'name' => __('Landing page', 'horizon-posttypes'),
-                'singular_name' => __('Landing page', 'horizon-posttypes'),
-                'menu_name' => __('Landing page', 'horizon-posttypes'),
-                'add_new' => __('Ajouter un élément', 'horizon-posttypes'),
-                'add_new_item' => __('Ajouter un nouvel élément', 'horizon-posttypes'),
-                'edit_item' => __('Modifier l’élément', 'horizon-posttypes'),
-                'new_item' => __('Nouvel élément', 'horizon-posttypes'),
-                'view_item' => __('Voir l’élément', 'horizon-posttypes'),
-                'view_items' => __('Voir les éléments', 'horizon-posttypes'),
-                'search_items' => __('Rechercher un élément', 'horizon-posttypes'),
-                'not_found' => __('Aucun élément trouvé', 'horizon-posttypes'),
-                'not_found_in_trash' => __('Aucun élément trouvé dans la corbeille', 'horizon-posttypes'),
-                'all_items' => __('Tous les éléments', 'horizon-posttypes'),
-                'archives' => __('Archives des éléments', 'horizon-posttypes'),
-            ],
+            'labels' => ObjectLabelService::postType(
+                Noun::fr('Landing page', 'Landing pages', Gender::Feminine),
+                Noun::en('Landing page', 'Landing pages'),
+                Noun::de('Landingpage', 'Landingpages', Gender::Feminine),
+                Noun::es('Landing page', 'Landing pages', Gender::Feminine),
+                Noun::it('Landing page', 'Landing page', Gender::Feminine),
+            ),
             'menu_icon' => 'dashicons-admin-post',
             'supports' => ['title', 'editor'],
             // 'rewrite'=> ['slug'=> 'custom'],
