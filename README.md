@@ -73,3 +73,7 @@ public static function getAvailablePostTypes(): array
     ];
 }
 ```
+
+## Tests
+
+GitHub Actions runs quick checks on every pull request (`.github/workflows/tests.yml`): PHP syntax, `composer validate`, Prettier on the changed PHP files and the translation catalogues (`tests/i18n-check.sh`, which needs WP-CLI and gettext: the `.pot` must hold exactly the strings of `src/`, every `.po` must be valid, complete and translated, every `.mo` must match its `.po`). Adding a translatable string therefore means updating the `.pot`, translating it in the 5 `.po` files and recompiling the `.mo` files.
