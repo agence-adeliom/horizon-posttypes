@@ -5,7 +5,10 @@ declare(strict_types=1);
 namespace Adeliom\HorizonPostTypes\PostTypes;
 
 use Adeliom\HorizonTools\Fields\Text\WysiwygField;
+use Adeliom\HorizonTools\Labels\Gender;
+use Adeliom\HorizonTools\Labels\Noun;
 use Adeliom\HorizonTools\PostTypes\AbstractPostType;
+use Adeliom\HorizonTools\Services\ObjectLabelService;
 use Extended\ACF\Fields\Text;
 
 class FAQ extends AbstractPostType
@@ -21,23 +24,17 @@ class FAQ extends AbstractPostType
     public function getConfig(array $config = []): array
     {
         $config['args'] = [
-            'label' => __('FAQ', 'horizon-posttypes'),
-            'labels' => [
-                'name' => __('FAQ', 'horizon-posttypes'),
-                'singular_name' => __('FAQ', 'horizon-posttypes'),
-                'menu_name' => __('FAQ', 'horizon-posttypes'),
-                'add_new' => __('Ajouter une question', 'horizon-posttypes'),
-                'add_new_item' => __('Ajouter une nouvelle question', 'horizon-posttypes'),
-                'edit_item' => __('Modifier la question', 'horizon-posttypes'),
-                'new_item' => __('Nouvelle question', 'horizon-posttypes'),
-                'view_item' => __('Voir la question', 'horizon-posttypes'),
-                'view_items' => __('Voir les questions', 'horizon-posttypes'),
-                'search_items' => __('Rechercher une question', 'horizon-posttypes'),
-                'not_found' => __('Aucune question trouvée', 'horizon-posttypes'),
-                'not_found_in_trash' => __('Aucune question trouvée dans la corbeille', 'horizon-posttypes'),
-                'all_items' => __('Toutes les questions', 'horizon-posttypes'),
-                'archives' => __('Archives des questions', 'horizon-posttypes'),
-            ],
+            // Chaque élément est une question ; le menu et le titre de la liste gardent « FAQ ».
+            'labels' => array_merge(
+                ObjectLabelService::postType(
+                    Noun::fr('Question', 'Questions', Gender::Feminine),
+                    Noun::en('Question', 'Questions'),
+                    Noun::de('Frage', 'Fragen', Gender::Feminine),
+                    Noun::es('Pregunta', 'Preguntas', Gender::Feminine),
+                    Noun::it('Domanda', 'Domande', Gender::Feminine),
+                ),
+                ['name' => __('FAQ', 'horizon-posttypes'), 'menu_name' => __('FAQ', 'horizon-posttypes')],
+            ),
             'menu_icon' => 'dashicons-format-status',
             'supports' => ['title'],
             'publicly_queryable' => false,

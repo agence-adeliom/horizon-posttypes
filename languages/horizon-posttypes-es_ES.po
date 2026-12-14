@@ -21,50 +21,6 @@ msgstr ""
 msgid "Avis"
 msgstr "Reseña"
 
-#: PostTypes/CustomerReview.php:40
-msgid "Ajouter un avis"
-msgstr "Añadir una reseña"
-
-#: PostTypes/CustomerReview.php:41
-msgid "Ajouter un nouvel avis"
-msgstr "Añadir una nueva reseña"
-
-#: PostTypes/CustomerReview.php:42
-msgid "Modifier l’avis"
-msgstr "Editar la reseña"
-
-#: PostTypes/CustomerReview.php:43
-msgid "Nouvel avis"
-msgstr "Nueva reseña"
-
-#: PostTypes/CustomerReview.php:44
-msgid "Voir l’avis"
-msgstr "Ver la reseña"
-
-#: PostTypes/CustomerReview.php:45
-msgid "Voir les avis"
-msgstr "Ver las reseñas"
-
-#: PostTypes/CustomerReview.php:46
-msgid "Rechercher un avis"
-msgstr "Buscar una reseña"
-
-#: PostTypes/CustomerReview.php:47
-msgid "Aucun avis trouvé"
-msgstr "Ninguna reseña encontrada"
-
-#: PostTypes/CustomerReview.php:48
-msgid "Aucun avis trouvé dans la corbeille"
-msgstr "Ninguna reseña encontrada en la papelera"
-
-#: PostTypes/CustomerReview.php:49
-msgid "Tous les avis"
-msgstr "Todas las reseñas"
-
-#: PostTypes/CustomerReview.php:50
-msgid "Archives des avis"
-msgstr "Archivos de reseñas"
-
 #: PostTypes/CustomerReview.php:68
 msgid "Avis client"
 msgstr "Reseña del cliente"
@@ -108,50 +64,6 @@ msgstr "Si no se proporciona ninguna foto, se mostrarán las iniciales del nombr
 msgid "FAQ"
 msgstr "FAQ"
 
-#: PostTypes/FAQ.php:29
-msgid "Ajouter une question"
-msgstr "Añadir una pregunta"
-
-#: PostTypes/FAQ.php:30
-msgid "Ajouter une nouvelle question"
-msgstr "Añadir una nueva pregunta"
-
-#: PostTypes/FAQ.php:31
-msgid "Modifier la question"
-msgstr "Editar la pregunta"
-
-#: PostTypes/FAQ.php:32
-msgid "Nouvelle question"
-msgstr "Nueva pregunta"
-
-#: PostTypes/FAQ.php:33
-msgid "Voir la question"
-msgstr "Ver la pregunta"
-
-#: PostTypes/FAQ.php:34
-msgid "Voir les questions"
-msgstr "Ver las preguntas"
-
-#: PostTypes/FAQ.php:35
-msgid "Rechercher une question"
-msgstr "Buscar una pregunta"
-
-#: PostTypes/FAQ.php:36
-msgid "Aucune question trouvée"
-msgstr "Ninguna pregunta encontrada"
-
-#: PostTypes/FAQ.php:37
-msgid "Aucune question trouvée dans la corbeille"
-msgstr "Ninguna pregunta encontrada en la papelera"
-
-#: PostTypes/FAQ.php:38
-msgid "Toutes les questions"
-msgstr "Todas las preguntas"
-
-#: PostTypes/FAQ.php:39
-msgid "Archives des questions"
-msgstr "Archivos de preguntas"
-
 #: PostTypes/FAQ.php:52
 msgid "Question"
 msgstr "Pregunta"
@@ -163,60 +75,6 @@ msgstr "Enunciado de la pregunta"
 #: PostTypes/FAQ.php:63
 msgid "Réponse de la question"
 msgstr "Respuesta a la pregunta"
-
-#: PostTypes/LandingPage.php:22
-msgid "LandingPage"
-msgstr "LandingPage"
-
-#: PostTypes/LandingPage.php:24
-#: PostTypes/LandingPage.php:25
-#: PostTypes/LandingPage.php:26
-msgid "Landing page"
-msgstr "Landing page"
-
-#: PostTypes/LandingPage.php:27
-msgid "Ajouter un élément"
-msgstr "Añadir un elemento"
-
-#: PostTypes/LandingPage.php:28
-msgid "Ajouter un nouvel élément"
-msgstr "Añadir un nuevo elemento"
-
-#: PostTypes/LandingPage.php:29
-msgid "Modifier l’élément"
-msgstr "Editar el elemento"
-
-#: PostTypes/LandingPage.php:30
-msgid "Nouvel élément"
-msgstr "Nuevo elemento"
-
-#: PostTypes/LandingPage.php:31
-msgid "Voir l’élément"
-msgstr "Ver el elemento"
-
-#: PostTypes/LandingPage.php:32
-msgid "Voir les éléments"
-msgstr "Ver los elementos"
-
-#: PostTypes/LandingPage.php:33
-msgid "Rechercher un élément"
-msgstr "Buscar un elemento"
-
-#: PostTypes/LandingPage.php:34
-msgid "Aucun élément trouvé"
-msgstr "Ningún elemento encontrado"
-
-#: PostTypes/LandingPage.php:35
-msgid "Aucun élément trouvé dans la corbeille"
-msgstr "Ningún elemento encontrado en la papelera"
-
-#: PostTypes/LandingPage.php:36
-msgid "Tous les éléments"
-msgstr "Todos los elementos"
-
-#: PostTypes/LandingPage.php:37
-msgid "Archives des éléments"
-msgstr "Archivos de elementos"
 
 #: PostTypes/LandingPage.php:49
 msgid "Bouton principal"
